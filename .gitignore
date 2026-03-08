@@ -1,0 +1,45 @@
+# Dependencias de Node.js
+node_modules/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Archivos de entorno
+.env
+
+# Directorios de salida
+dist/
+build/
+coverage/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# pm2 y otras herramientas de procesos
+pids/
+*.pid
+*.seed
+.pm2/
+*.pm2
+
+# Bases de datos locales
+*.sqlite
+*.db
+
+# Directorios temporales
+tmp/
+temp/
+
+# Archivos de configuración de usuario
+*.local
+*.sublime-workspace
+*.swp
+
+# Otros
+.idea/
+.vscode/
